@@ -1,0 +1,10 @@
+```python
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask again later", "Outlook not so good", "Cannot predict now"]
+
+question = "Will it rain tomorrow?"
+
+print(question)
+print(random.choice(answers))
+```
